@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora de Custos Mensais</title>
+    <link href="assets/index.css" rel="stylesheet">
+</head>
+<body>
+<script src="assets/index.js"></script>
+<div class="container">
+    <h2>Custos Mensais</h2>
+
+    <label>Salário Mensal (R$)</label>
+    <input type="number" id="salario" placeholder="Ex: 3000">
+
+    <hr>
+
+    <label>Nome da Despesa</label>
+    <input type="text" id="nomeDespesa" placeholder="Ex: Aluguel">
+    
+     <hr>
+    <label>Valor da Despesa (R$)</label>
+    <input type="number" id="valorDespesa" placeholder="Ex: 1200">
+
+    <button onclick="adicionarDespesa()">Adicionar Despesa</button>
+
+    <ul id="listaDespesas"></ul>
+
+    <div class="resultado" id="resultado"></div>
+</div>
+
+</body>
+</html>
